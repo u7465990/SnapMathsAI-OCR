@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 真实数据（隐私/版权，不入库）
+Handwritingdataset/
+data/
+kumon/
+pdf/
+image/
+
+# 模型权重 & 输出产物
+*.pth
+*.pt
+*.safetensors
+*.onnx
+*.bin
+models/
+output_result.json
+output_visualized.jpg
+
+# 密钥与配置
+.env
+.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store

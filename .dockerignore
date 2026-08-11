@@ -1,0 +1,11 @@
+__pycache__/
+data/
+Handwritingdataset/
+PP-OCRv5/
+.git
+.gitignore
+.vscode/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
